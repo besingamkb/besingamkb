@@ -11,8 +11,8 @@
   <text class="intro" x="44" y="196">modernization. PHP roots. TypeScript daily. Increasing amounts of Go and Rust.</text>
   <text class="contact" x="44" y="225">↗ PORTFOLIO　 ↗ LINKEDIN　 ✉ EMAIL</text>
   <text class="section" x="44" y="284">DEVELOPER TELEMETRY</text>
-  <text class="updated" x="856" y="284" text-anchor="end">updated 2026-12-12 · public GitHub data</text>
-  <g transform="translate(44 0)"><text class="metric-value" y="320">102</text><text class="metric-label" y="342">PUBLIC REPOS</text></g><g transform="translate(205 0)"><text class="metric-value" y="320">69</text><text class="metric-label" y="342">ORIGINAL BUILDS</text></g><g transform="translate(366 0)"><text class="metric-value" y="320">33</text><text class="metric-label" y="342">ORIGINAL STARS</text></g><g transform="translate(527 0)"><text class="metric-value" y="320">23</text><text class="metric-label" y="342">FOLLOWERS</text></g><g transform="translate(688 0)"><text class="metric-value" y="320">12+</text><text class="metric-label" y="342">YEARS SHIPPING</text></g>
+  <text class="updated" x="856" y="284" text-anchor="end">updated 2026-12-13 · public GitHub data</text>
+  <g transform="translate(44 0)"><text class="metric-value" y="320">103</text><text class="metric-label" y="342">PUBLIC REPOS</text></g><g transform="translate(205 0)"><text class="metric-value" y="320">69</text><text class="metric-label" y="342">ORIGINAL BUILDS</text></g><g transform="translate(366 0)"><text class="metric-value" y="320">33</text><text class="metric-label" y="342">ORIGINAL STARS</text></g><g transform="translate(527 0)"><text class="metric-value" y="320">23</text><text class="metric-label" y="342">FOLLOWERS</text></g><g transform="translate(688 0)"><text class="metric-value" y="320">12+</text><text class="metric-label" y="342">YEARS SHIPPING</text></g>
   <rect x="44" y="360" width="812" height="1" fill="#D8DEE4"/>
   <text class="section" x="44" y="395">REPOSITORY LANGUAGE MIX</text>
   <text class="updated" x="856" y="395" text-anchor="end">primary language · original repositories · forks excluded</text>
@@ -24,5 +24,5 @@
   <line x1="482" x2="816" y1="704" y2="704" stroke="#D0D7DE"/><rect x="482" y="678.0289855072464" width="34" height="26.0" rx="4" fill="#A6D84B"/><text class="axis" x="499" y="723" text-anchor="middle">2014</text><rect x="530" y="655.304347826087" width="34" height="48.7" rx="4" fill="#A6D84B"/><rect x="578" y="643.9420289855072" width="34" height="60.1" rx="4" fill="#A6D84B"/><rect x="626" y="635.8260869565217" width="34" height="68.2" rx="4" fill="#A6D84B"/><text class="axis" x="643" y="723" text-anchor="middle">2020</text><rect x="674" y="630.9565217391305" width="34" height="73.0" rx="4" fill="#A6D84B"/><rect x="722" y="608.231884057971" width="34" height="95.8" rx="4" fill="#A6D84B"/><rect x="770" y="592" width="34" height="112.0" rx="4" fill="#A6D84B"/><text class="axis" x="787" y="723" text-anchor="middle">2026</text>
   <line x1="44" x2="856" y1="775" y2="775" stroke="#D8DEE4"/>
   <text class="footer" x="44" y="803">PHP → TYPESCRIPT → GO + RUST</text>
-  <text class="footer accent" x="856" y="803" text-anchor="end">102 PUBLIC REPOSITORIES · 69 AUTHORED</text>
+  <text class="footer accent" x="856" y="803" text-anchor="end">103 PUBLIC REPOSITORIES · 69 AUTHORED</text>
 </svg>
